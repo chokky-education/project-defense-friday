@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="พื้นที่อ่านและซ้อมตอบสอบ Project จบ สำหรับ Backup Production"
+    />
+    <meta name="theme-color" content="#171816" />
+    <title>สอบ Project จบ ในวันศุกร์</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="content.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">ข้ามไปเนื้อหาหลัก</a>
+
+    <header class="command-bar">
+      <div class="brand-lockup" aria-label="สอบ Project จบ ในวันศุกร์">
+        <span class="brand-index">F／17</span>
+        <span class="brand-name">DEFENSE LAB</span>
+      </div>
+
+      <div class="exam-status" aria-live="polite">
+        <span id="exam-distance">กำลังคำนวณวันสอบ</span>
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>Backup Production</span>
+      </div>
+    </header>
+
+    <div class="app-shell">
+      <aside class="side-rail">
+        <nav class="study-nav" aria-label="ส่วนการเรียน">
+          <button type="button" data-view-target="overview" aria-current="page">
+            <span>01</span> ภาพรวม
+          </button>
+          <button type="button" data-view-target="stack">
+            <span>02</span> Tech Stack
+          </button>
+          <button type="button" data-view-target="defense">
+            <span>03</span> Code Defense
+          </button>
+          <button type="button" data-view-target="demo">
+            <span>04</span> Demo
+          </button>
+          <button type="button" data-view-target="mock">
+            <span>05</span> Mock Exam
+          </button>
+        </nav>
+
+        <section class="readiness" aria-labelledby="readiness-title">
+          <div class="eyebrow" id="readiness-title">ความพร้อม</div>
+          <div class="readiness-value"><span id="readiness-value">0</span>%</div>
+          <progress id="readiness-progress" max="100" value="0">0%</progress>
+          <p id="readiness-copy">เริ่มจากเข้าใจ Flow หลักหนึ่งรอบ</p>
+          <button class="text-button" id="reset-progress" type="button">ล้าง Progress</button>
+        </section>
+      </aside>
+
+      <main id="main-content" class="workspace" tabindex="-1">
+        <section class="view-panel is-active" data-view-panel="overview" aria-labelledby="overview-title">
+          <div class="section-heading entrance-item">
+            <div>
+              <p class="eyebrow">FRIDAY DEFENSE / START HERE</p>
+              <h1 id="overview-title">พูดให้เห็นว่า<br />คุณเข้าใจระบบ</h1>
+            </div>
+            <p class="heading-note">
+              เป้าหมายไม่ใช่จำทุกบรรทัด แต่ต้องตามเหตุและผลจาก Input ไปถึงผลกระทบได้
+            </p>
+          </div>
+
+          <section class="focus-strip entrance-item" aria-label="สูตรตอบโค้ดสด">
+            <span class="focus-number">4</span>
+            <div>
+              <p class="eyebrow">สูตรตอบทุกบรรทัด</p>
+              <p>รับอะไร → ทำอะไร → ทำไมต้องมี → ถ้าเอาออกเสียอะไร</p>
+            </div>
+          </section>
+
+          <div class="overview-grid">
+            <section class="script-block entrance-item" aria-labelledby="pitch-title">
+              <div class="block-heading">
+                <div>
+                  <p class="eyebrow">SCRIPT / 60 SEC</p>
+                  <h2 id="pitch-title">แนะนำ Project</h2>
+                </div>
+                <button class="quiet-button" type="button" data-copy-target="project-pitch">คัดลอก</button>
+              </div>
+              <p id="project-pitch" class="script-copy"></p>
+            </section>
+
+            <section class="script-block entrance-item" aria-labelledby="ai-title">
+              <div class="block-heading">
+                <div>
+                  <p class="eyebrow">TRANSPARENCY</p>
+                  <h2 id="ai-title">ตอบเรื่อง Vibe Coding</h2>
+                </div>
+                <button class="quiet-button" type="button" data-copy-target="ai-disclosure">คัดลอก</button>
+              </div>
+              <p id="ai-disclosure" class="script-copy"></p>
+            </section>
+          </div>
+
+          <section class="flow-section entrance-item" aria-labelledby="flow-title">
+            <div class="block-heading">
+              <div>
+                <p class="eyebrow">SYSTEM SPINE</p>
+                <h2 id="flow-title">Flow ที่ใช้ตอบทั้ง Project</h2>
+              </div>
+              <p class="micro-copy">เปิดโค้ดตรงไหน ให้หาว่าอยู่ขั้นใดก่อน</p>
+            </div>
+            <ol id="system-flow" class="flow-rail"></ol>
+          </section>
+        </section>
+
+        <section class="view-panel" data-view-panel="stack" aria-labelledby="stack-title" hidden>
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">WHY THIS STACK</p>
+              <h1 id="stack-title">เหตุผล ไม่ใช่<br />รายชื่อเครื่องมือ</h1>
+            </div>
+            <p class="heading-note">
+              เชื่อมทุก Technology กับ Requirement ทางเลือก และข้อแลกเปลี่ยน
+            </p>
+          </div>
+
+          <div class="toolbar">
+            <label for="stack-search">ค้นหา Technology หรือเหตุผล</label>
+            <input id="stack-search" type="search" placeholder="เช่น Supabase, Runtime, Database" />
+          </div>
+          <div id="stack-list" class="study-list" aria-live="polite"></div>
+        </section>
+
+        <section class="view-panel" data-view-panel="defense" aria-labelledby="defense-title" hidden>
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">LIVE CODE MODE</p>
+              <h1 id="defense-title">เปิดไฟล์ไหน<br />ก็ตั้งหลักได้</h1>
+            </div>
+            <p class="heading-note">
+              เริ่มจาก Layer ของไฟล์ แล้วค่อยอธิบาย Failure mode เมื่อถอดโค้ดออก
+            </p>
+          </div>
+
+          <div class="toolbar toolbar-inline">
+            <label for="defense-filter">กรองตาม Layer</label>
+            <select id="defense-filter">
+              <option value="all">ทุก Layer</option>
+            </select>
+          </div>
+          <div id="defense-list" class="study-list code-list" aria-live="polite"></div>
+        </section>
+
+        <section class="view-panel" data-view-panel="demo" aria-labelledby="demo-title" hidden>
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">DEMO RUNBOOK</p>
+              <h1 id="demo-title">สาธิตให้จบ<br />แม้มีปัญหา</h1>
+            </div>
+            <p class="heading-note">
+              ทุกขั้นมีเป้าหมายและเส้นทางสำรอง ห้ามแก้ข้อมูล Production โดยไม่จำเป็น
+            </p>
+          </div>
+          <ol id="demo-list" class="demo-runbook"></ol>
+        </section>
+
+        <section class="view-panel" data-view-panel="mock" aria-labelledby="mock-title" hidden>
+          <div class="section-heading mock-heading">
+            <div>
+              <p class="eyebrow">ORAL EXAM SIMULATOR</p>
+              <h1 id="mock-title">คิดก่อนเปิด<br />แนวคำตอบ</h1>
+            </div>
+            <p class="heading-note">
+              ตอบออกเสียงให้จบก่อนกดเฉลย แล้วประเมินตามจริงเพื่อสร้าง Progress
+            </p>
+          </div>
+
+          <article class="mock-stage" aria-live="polite">
+            <div class="mock-meta">
+              <span id="mock-category">กำลังเตรียมคำถาม</span>
+              <span id="mock-counter">—</span>
+            </div>
+            <h2 id="mock-question">กำลังโหลดคำถาม…</h2>
+
+            <div class="mock-actions">
+              <button id="reveal-answer" class="primary-button" type="button" aria-expanded="false">
+                เปิดแนวคำตอบ
+              </button>
+              <button id="next-question" class="secondary-button" type="button">สุ่มข้อต่อไป</button>
+            </div>
+
+            <div id="mock-answer" class="mock-answer" hidden>
+              <p class="eyebrow">แนวคำตอบ</p>
+              <p id="mock-answer-copy"></p>
+              <fieldset class="confidence-fieldset">
+                <legend>ถ้าเจอข้อนี้ในห้องสอบ ตอนนี้คุณอยู่ระดับไหน</legend>
+                <div class="confidence-actions">
+                  <button type="button" data-confidence="0">ยังตอบไม่ได้</button>
+                  <button type="button" data-confidence="1">พอตอบได้</button>
+                  <button type="button" data-confidence="2">ตอบได้ชัด</button>
+                </div>
+              </fieldset>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+    <noscript>เว็บนี้ต้องเปิด JavaScript เพื่อใช้การสุ่มคำถามและบันทึก Progress</noscript>
+  </body>
+</html>

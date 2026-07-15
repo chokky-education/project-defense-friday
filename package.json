@@ -1,0 +1,11 @@
+{
+  "name": "project-defense-friday",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline study and mock-defense workspace for Backup Production",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/site.test.js tests/server.test.js",
+    "check": "npm test"
+  }
+}
